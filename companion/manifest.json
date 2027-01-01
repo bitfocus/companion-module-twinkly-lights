@@ -21,7 +21,7 @@
 		"apiVersion": "0.0.0",
 		"entrypoint": "../dist/main.js"
 	},
-	"legacyIds": ["twinkly-pro"],
+	"legacyIds": [],
 	"manufacturer": "Twinkly",
 	"products": ["Twinkly Pro PRO", "Twinkly Pro MAX", "Twinkly Pro PLUS", "Twinkly Pro Lightwall", "Twinkly"],
 	"keywords": ["lighting", "led", "osc", "rest", "twinkly", "pixel", "christmas"]
